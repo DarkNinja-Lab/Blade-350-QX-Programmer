@@ -16,14 +16,6 @@
 # Blade 350 QX 2 Firware & Flasher, GUI Software
 Firmware Version Release & 2.0
 
-`Update_Utility.exe`  [Here](https://github.com/DarkNinja-Lab/Ender-3-4.2.2-Firmware/releases/download/Release/Ender3_4.2.2-HappyNET_Firmware.bin)
-
-`Release.bin`  [Here](https://github.com/DarkNinja-Lab/Ender-3-4.2.2-Firmware/releases/download/Release/Ender3_4.2.2-HappyNET_Firmware.bin)
-
-`Version_2.0.bin`  [Here](https://github.com/DarkNinja-Lab/Ender-3-4.2.2-Firmware/releases/download/Release/Ender3_4.2.2-HappyNET_Firmware.bin)
-
-
-
 
 <!-- MARKDOWN LINKS & IMAGES -->
 
